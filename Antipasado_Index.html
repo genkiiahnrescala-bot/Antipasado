@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - My Portfolio</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #fce4ec, #e8f5e1);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #4f5d4a;
+        }
+
+        
+        .top-nav {
+            background-color: #ffffff;
+            padding: 18px;
+            text-align: center;
+            border-bottom: 4px solid #9caf88;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .top-nav a {
+            color: #6f8f5f;
+            margin: 0 18px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .top-nav a:hover {
+            color: #d95d85;
+        }
+
+        
+        .content {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 35px;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.8);
+            border: 3px solid #9caf88;
+            border-radius: 25px;
+            box-shadow: 0 8px 25px rgba(111, 143, 95, 0.2);
+        }
+
+        
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 6px solid #d95d85;
+            object-fit: cover;
+            margin-bottom: 20px;
+
+            animation: floating 3s ease-in-out infinite;
+            box-shadow: 0 8px 20px rgba(217, 93, 133, 0.3);
+        }
+
+        
+        @keyframes floating {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        
+        h1 {
+            color: #6f8f5f;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #d95d85;
+            margin-top: 35px;
+            font-size: 25px;
+        }
+
+        h3 {
+            color: #789b68;
+            font-size: 18px;
+        }
+
+        
+        p {
+            font-size: 18px;
+            color: #555555;
+            line-height: 1.6;
+        }
+
+        
+        img:not(.profile-pic),
+        video,
+        audio {
+            width: 300px;
+            max-width: 90%;
+            margin: 15px auto;
+            border: 5px solid #b8cda9;
+            border-radius: 18px;
+            display: block;
+            box-shadow: 0 6px 15px rgba(111, 143, 95, 0.2);
+        }
+
+        
+        audio {
+            border: none;
+            box-shadow: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-nav">
+        <a href="Portfolio.html">Home</a>
+        <a href="About-me.html">About Me</a>
+        <a href="contact.html">Contact Info</a>
+    </div>
+
+    <div class="content">
+
+        <img src="profile.jpg" alt="PROFILE" class="profile-pic">
+
+        <h1>Welcome to My Portfolio</h1>
+
+        <p>
+            Hello! This is my simple portfolio. And its all about me.
+        </p>
+
+        <h2>My Photos</h2>
+
+        <h3>Me🤟</h3>
+
+        <img src="ME.png" alt="ME">
+
+        <h2>My Video</h2>
+
+        <h3>Best Memories</h3>
+
+        <video controls>
+            <source src="LOL.mp4">
+        </video>
+
+        <h2>My Audio</h2>
+
+        <h3>My favorite song🎧</h3>
+
+        <audio controls>
+            <source src="Midnight-sun.m4a" type="audio/mp4">
+        </audio>
+
+    </div>
+
+</body>
+</html>

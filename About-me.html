@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - My Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #faf5f3;
+            font-family: 'DM Sans', sans-serif;
+            margin: 0;
+            color: #62685c;
+        }
+
+        
+        .top-nav {
+            background: #e8eee2;
+            padding: 22px;
+            text-align: center;
+            border-bottom: 2px solid #f1dce2;
+        }
+
+        .top-nav a {
+            color: #75866d;
+            margin: 0 18px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .top-nav a:hover {
+            color: #cf8fa5;
+        }
+
+        
+        .content {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        
+        .welcome {
+            background: linear-gradient(135deg, #f4dfe5, #e6eddf);
+            padding: 45px 20px;
+            border-radius: 25px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .welcome h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            color: #8c7580;
+            margin: 0;
+        }
+
+        .welcome p {
+            color: #829075;
+            letter-spacing: 3px;
+            font-size: 11px;
+        }
+
+        /* Cards */
+        .card {
+            background: #fffdfc;
+            padding: 30px;
+            border-radius: 22px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(160, 130, 140, 0.08);
+            border: 1px solid #f1e5e5;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(160, 130, 140, 0.13);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #b17e91;
+            font-size: 26px;
+            margin-top: 0;
+        }
+
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            margin-top: 0;
+        }
+
+        p, li {
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        strong {
+            color: #a8798b;
+        }
+
+        
+        .details p {
+            border-bottom: 1px solid #f2e6e7;
+            padding-bottom: 10px;
+        }
+        
+        .sections {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .hobbies {
+            background: #eaf0e4;
+        }
+
+        .favorites {
+            background: #f7e8ed;
+        }
+
+        .hobbies h3 {
+            color: #788a70;
+        }
+
+        .favorites h3 {
+            color: #b17e91;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #a77f8d;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+
+        
+        @media (max-width: 600px) {
+            .content {
+                margin: 20px auto;
+                padding: 15px;
+            }
+
+            .sections {
+                grid-template-columns: 1fr;
+            }
+
+            .welcome h1 {
+                font-size: 29px;
+            }
+
+            .top-nav a {
+                margin: 0 8px;
+                font-size: 13px;
+            }
+
+            .card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-nav">
+        <a href="Portfolio.html">Home</a>
+        <a href="About-me.html">About Me</a>
+        <a href="contact.html">Contact Info</a>
+    </div>
+
+    <div class="content">
+
+        <div class="welcome">
+            <h1>♡ MY WORLD ♡</h1>
+            <p>COME AND GET TO KNOW ME!</p>
+            <p>🌷 ✿ 🌿 ✿ 🌷</p>
+        </div>
+
+        <div class="card details">
+            <h2>About Me 🎀</h2>
+
+            <p><strong>Name:</strong> Jhed Antipasado</p>
+            <p><strong>Age:</strong> 15 Years Old</p>
+            <p><strong>Grade & Section:</strong> Grade 10 - Diamond</p>
+            <p><strong>School:</strong> Don Bosco National High School</p>
+            <p><strong>Birthday:</strong> March 5, 2011</p>
+
+            <p>
+                Hi! I'm a Grade 10 student. This website contains
+                information about myself. I hope we connect with
+                each other! Enjoy my website! ♡
+            </p>
+        </div>
+
+        <div class="sections">
+
+            <div class="card hobbies">
+                <h3>My Hobbies 🌷</h3>
+                <ul>
+                    <li>📸 Taking selfies</li>
+                    <li>🎵 Listening to music</li>
+                    <li>🎮 Playing games</li>
+                    <li>💗 Beauty care</li>
+                </ul>
+            </div>
+
+            <div class="card favorites">
+                <h3>My Favorites ♡</h3>
+                <ul>
+                    <li>💕 I love Pink</li>
+                    <li>🌆 Going out with friends</li>
+                    <li>🍡 I like sweets</li>
+                    <li>🧺 I love romcoms</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        “Be who you are, not the world want you to be.” ♡
+        <p> Jhed 🌸</p>
+    </footer>
+
+</body>
+</html>
